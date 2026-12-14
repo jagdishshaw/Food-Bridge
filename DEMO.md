@@ -1,8 +1,10 @@
 # FoodBridge — 2-Minute Demo Script & Test Accounts
 
-## Seeded Test Accounts (Bengaluru Pilot)
+## Seeded Demo Accounts (Bengaluru Pilot)
 
-All demo accounts share the password: **`Password123!`**
+All seeded demo accounts share the password: **`Password123!`**. These accounts use fictional/sample data. They are available in local development and the public Render showcase.
+
+The public showcase shares one temporary database: visitors can change its sample listings and account data. Do not enter real personal, organization, or donation information. The free Render service can restart or redeploy, which can reset its sample data and temporary uploads.
 
 | Role | Organization | Email | Status |
 | :--- | :--- | :--- | :--- |
