@@ -61,7 +61,7 @@ Open [http://localhost:3000](http://localhost:3000). With no Supabase credential
 npm run seed
 ```
 
-Local demo accounts and the walkthrough script are documented in [DEMO.md](DEMO.md). **These shared demo accounts are for local demonstrations only. Do not create or seed them in a public production deployment.**
+Sample accounts and the walkthrough script are documented in [DEMO.md](DEMO.md). These accounts are for local development and the public showcase only; never use them with real participant data or in production.
 
 ## ✅ Verify the project
 
