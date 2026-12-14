@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: foodbridge
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    autoDeployTrigger: commit
+    healthCheckPath: /api/health
+    envVars:
+      - key: FOODBRIDGE_BACKEND
+        value: supabase
+      - key: FOODBRIDGE_SESSION_SECRET
+        generateValue: true
+      - key: NEXT_PUBLIC_SUPABASE_URL
+        sync: false
+      - key: NEXT_PUBLIC_SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: NEXT_PUBLIC_MEAL_WEIGHT_KG
+        value: "0.4"
+      - key: NEXT_PUBLIC_CO2_PER_KG
+        value: "2.5"
+      - key: NEXT_PUBLIC_MAX_SAFE_HOURS
+        value: "6"
