@@ -21,7 +21,7 @@ The public showcase shares one temporary database: visitors can change its sampl
 ## 2-Minute Live Demo Script
 
 ### 0:00 – 0:20 — Landing Page & Public Impact
-1. Open **http://localhost:3000**.
+1. Open the [live FoodBridge demo](https://foodbridge-nvcf.onrender.com). For local development, use **http://localhost:3000**.
 2. Highlight the value proposition ("Post in under 60 seconds") and the live impact snapshot card.
 3. Click **Live Impact** (`/impact`) to show total kg redirected, estimated meals (`0.4 kg/meal`), CO2 avoided, and the weekly Recharts bar chart.
 
